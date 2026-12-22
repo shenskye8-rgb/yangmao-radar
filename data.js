@@ -9,6 +9,14 @@ const DEALS = [
     "url": "https://store.epicgames.com/p/demonic-mahjong-b2778d"
   },
   {
+    "title": "千问办公 1 个月会员",
+    "category": "AI",
+    "source": "千问办公",
+    "description": "桌面端登录并完成一个新用户任务后领取，只安装不算。",
+    "deadline": "2026-12-31T23:59:59+08:00",
+    "url": "https://qwenwork.cn"
+  },
+  {
     "title": "降世神通格斗游戏 Tagah 角色包",
     "category": "游戏",
     "source": "Steam",
