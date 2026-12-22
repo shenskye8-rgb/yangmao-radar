@@ -6,7 +6,8 @@ const DEALS = [
     "source": "Epic",
     "description": "Epic 限时免费，领取后永久保留。英文名 Demonic Mahjong。",
     "deadline": "2026-12-22T16:00:00+00:00",
-    "url": "https://store.epicgames.com/p/demonic-mahjong-b2778d"
+    "url": "https://store.epicgames.com/p/demonic-mahjong-b2778d",
+    "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png"
   },
   {
     "title": "千问办公 1 个月会员",

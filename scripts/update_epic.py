@@ -39,6 +39,8 @@ def fetch_epic_free():
                     continue
                 title = e["title"]
                 cn = CN_NAMES.get(title)
+                image = next((i["url"] for i in e.get("keyImages", [])
+                              if i.get("type") == "OfferImageWide"), "")
                 deals.append({
                     "title": f"《{cn}》免费入库" if cn else f"{title} 免费入库",
                     "category": "游戏",
@@ -46,6 +48,7 @@ def fetch_epic_free():
                     "description": "Epic 限时免费，领取后永久保留。" + (f"英文名 {title}。" if cn else ""),
                     "deadline": offer["endDate"].replace(".000Z", "+00:00"),
                     "url": f"https://store.epicgames.com/p/{slug}",
+                    "image": image,
                 })
     return deals
 
