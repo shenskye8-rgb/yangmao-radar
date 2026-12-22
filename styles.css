@@ -1,0 +1,54 @@
+:root {
+  --ink: #111;
+  --paper: #fff;
+  --muted: #6b6b6b;
+  --line: #e5e5e5;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.hero { padding: 56px 20px 28px; max-width: 960px; margin: 0 auto; }
+.date { color: var(--muted); margin: 0 0 8px; }
+h1 { font-size: clamp(56px, 14vw, 112px); line-height: .95; margin: 0; letter-spacing: -0.04em; }
+.subtitle { font-size: 20px; margin: 16px 0 32px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); }
+.stats div { padding: 16px 8px; }
+.stats strong { display: block; font-size: 30px; }
+.stats span { color: var(--muted); font-size: 13px; }
+.filters {
+  position: sticky; top: 0; z-index: 2;
+  display: flex; gap: 8px; padding: 14px 20px;
+  background: rgba(255,255,255,.92); backdrop-filter: blur(10px);
+  max-width: 960px; margin: 0 auto;
+}
+.filters button {
+  border: 1px solid var(--ink); background: var(--paper); color: var(--ink);
+  border-radius: 999px; padding: 8px 18px; font-size: 15px; cursor: pointer;
+}
+.filters button.active { background: var(--ink); color: var(--paper); }
+main { max-width: 960px; margin: 0 auto; padding: 8px 20px 40px; }
+.deal {
+  display: grid; grid-template-columns: 1fr auto; gap: 16px;
+  padding: 24px 0; border-bottom: 1px solid var(--line);
+  animation: rise .45s ease both;
+}
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.meta { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+.deal h2 { margin: 0 0 8px; font-size: 24px; }
+.deal p { margin: 0; color: #333; line-height: 1.6; }
+.deadline { font-weight: 700; margin-top: 10px !important; }
+.claim {
+  align-self: center; background: var(--ink); color: var(--paper);
+  text-decoration: none; padding: 12px 20px; border-radius: 999px; white-space: nowrap;
+}
+.empty, footer { color: var(--muted); text-align: center; padding: 32px 20px; }
+@media (max-width: 560px) {
+  .deal { grid-template-columns: 1fr; }
+  .claim { justify-self: start; }
+  .stats strong { font-size: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .deal { animation: none; } }

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>羊毛雷达</title>
+  <meta name="description" content="免费游戏、AI 福利和软件限免聚合，每天更新。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="date" id="today"></p>
+    <h1>羊毛雷达</h1>
+    <p class="subtitle">免费的东西，过期之前领走。</p>
+    <div class="stats">
+      <div><strong id="active-count">0</strong><span>正在进行</span></div>
+      <div><strong id="ending-count">0</strong><span>24 小时内截止</span></div>
+      <div><strong>0 元</strong><span>全部零成本</span></div>
+    </div>
+  </header>
+
+  <nav class="filters" aria-label="分类筛选">
+    <button class="active" data-filter="全部">全部</button>
+    <button data-filter="游戏">游戏</button>
+    <button data-filter="AI">AI</button>
+    <button data-filter="软件">软件</button>
+  </nav>
+
+  <main>
+    <section id="deal-list" class="deal-list" aria-live="polite"></section>
+    <p id="empty" class="empty" hidden>这个分类暂时没有能领的，明天再来。</p>
+  </main>
+
+  <footer>每天更新 · 只收零成本、不绑卡的福利</footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
