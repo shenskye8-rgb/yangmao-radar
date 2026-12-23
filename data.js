@@ -1,13 +1,13 @@
 // 本文件由 scripts/update_epic.py 自动生成，不要手动改。
 const DEALS = [
   {
-    "title": "《抓抓地牢》免费入库",
+    "title": "Fortune Seller 免费入库",
     "category": "游戏",
     "source": "Epic",
-    "description": "Epic 限时免费，领取后永久保留。英文名 Dungeon Clawler。",
-    "deadline": "2026-12-23T16:00:00+00:00",
-    "url": "https://store.epicgames.com/p/dungeon-clawler-e9f16f",
-    "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png"
+    "description": "Epic 限时免费，领取后永久保留。",
+    "deadline": "2026-12-24T16:00:00+00:00",
+    "url": "https://store.epicgames.com/p/fortune-seller-218103",
+    "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg"
   },
   {
     "title": "千问办公 1 个月会员",
