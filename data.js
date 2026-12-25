@@ -80,5 +80,13 @@ const DEALS = [
     "description": "新用户手机号注册+实名后领 GLM-5.3-Flash 1000万Token，到账30天有效，不绑卡。注意：赠送额度用完会自动扣现金余额，账户别充值留余额，用前再领。",
     "deadline": "2026-12-31T23:59:59+08:00",
     "url": "https://www.scnet.cn/home/subject/maas/index.html"
+  },
+  {
+    "title": "智谱 ZCode 圣诞礼包：1 亿 GLM-5.4 Token",
+    "category": "AI",
+    "source": "智谱 ZCode",
+    "description": "最新版 ZCode 应用内弹窗领取，每账号/每设备限一次、限量先到先得；首轮 12-25 21:00 已开，第二轮 12-27 00:00。只能在 ZCode 的 Start Plan 里用，12-25 23:00 至 12-28 09:00 有效，逾期失效；不绑卡、无自动续费。官网 zcode.z.ai 下载。",
+    "deadline": "2026-12-28T09:00:00+08:00",
+    "url": "https://zcode.z.ai/cn"
   }
 ];
