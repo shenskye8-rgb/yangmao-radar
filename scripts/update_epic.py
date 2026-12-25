@@ -18,6 +18,7 @@ CN_NAMES = {
     "Graveyard Keeper": "守墓人",
     "Dungeon Clawler": "抓抓地牢",
     "Sea of Stars: Sunset Edition": "星之海：日落版",
+    "DEATHLOOP": "死亡循环",
 }
 
 # 手动维护的福利（AI、软件、Steam 等没有统一接口的）放在 manual.json，

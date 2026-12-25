@@ -1,13 +1,13 @@
 // 本文件由 scripts/update_epic.py 自动生成，不要手动改。
 const DEALS = [
   {
-    "title": "《星之海：日落版》免费入库",
+    "title": "《死亡循环》免费入库",
     "category": "游戏",
     "source": "Epic",
-    "description": "Epic 限时免费，领取后永久保留。英文名 Sea of Stars: Sunset Edition。",
-    "deadline": "2026-12-25T16:00:00+00:00",
-    "url": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
-    "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg"
+    "description": "Epic 限时免费，领取后永久保留。英文名 DEATHLOOP。",
+    "deadline": "2026-12-26T16:00:00+00:00",
+    "url": "https://store.epicgames.com/p/deathloop",
+    "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93"
   },
   {
     "title": "千问办公 1 个月会员",
