@@ -78,5 +78,21 @@
     "description": "最新版 ZCode 应用内弹窗领取，每账号/每设备限一次、限量先到先得；首轮 12-25 21:00 已开，第二轮 12-27 00:00。只能在 ZCode 的 Start Plan 里用，12-25 23:00 至 12-28 09:00 有效，逾期失效；不绑卡、无自动续费。官网 zcode.z.ai 下载。",
     "deadline": "2026-12-28T09:00:00+08:00",
     "url": "https://zcode.z.ai/cn"
+  },
+  {
+    "title": "WonderFox 圣诞送 5 款软件 1 年授权",
+    "category": "软件",
+    "source": "WonderFox",
+    "description": "官网填邮箱领授权码，不绑卡。第一轮至12-27：HD Video Converter Factory Pro、RecoveryFox AI、Photo Watermark；第二轮12-28起：DVD Ripper Pro、Video Watermark Pro。全部须在2027-01-04前激活，授权1年含更新、无技术支持，别点旁边的付费终身版。",
+    "deadline": "2027-01-04T23:59:59+08:00",
+    "url": "https://www.videoconverterfactory.com/christmas/?26pc"
+  },
+  {
+    "title": "Sybil 全部模型对话+API 免费至 1 月 1 日",
+    "category": "AI",
+    "source": "Sybil",
+    "description": "注册建 API Key 即可，全部模型网页对话与 API 0 元、不扣额度。警告：官方写明免费期间未付费请求可能被存储，只跑公开内容，别喂小说稿/私有代码/隐私。2027-01-01起收费。",
+    "deadline": "2027-01-01T00:00:00+08:00",
+    "url": "https://docs.sybil.com/guides/billing"
   }
 ]
