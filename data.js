@@ -1,13 +1,13 @@
 // 本文件由 scripts/update_epic.py 自动生成，不要手动改。
 const DEALS = [
   {
-    "title": "《死亡循环》免费入库",
+    "title": "《纪念碑谷3》免费入库",
     "category": "游戏",
     "source": "Epic",
-    "description": "Epic 限时免费，领取后永久保留。英文名 DEATHLOOP。",
-    "deadline": "2026-12-26T16:00:00+00:00",
-    "url": "https://store.epicgames.com/p/deathloop",
-    "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93"
+    "description": "Epic 限时免费，领取后永久保留。英文名 Monument Valley 3。",
+    "deadline": "2026-12-28T16:00:00+00:00",
+    "url": "https://store.epicgames.com/p/monument-valley-3-e8f642",
+    "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png"
   },
   {
     "title": "千问办公 1 个月会员",
