@@ -20,6 +20,8 @@ CN_NAMES = {
     "Sea of Stars: Sunset Edition": "星之海：日落版",
     "DEATHLOOP": "死亡循环",
     "Monument Valley 3": "纪念碑谷3",
+    "Alien: Isolation": "异形：隔离",
+    "The Survivalists": "岛屿生存者",
 }
 
 # 手动维护的福利（AI、软件、Steam 等没有统一接口的）放在 manual.json，
