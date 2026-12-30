@@ -22,6 +22,7 @@ CN_NAMES = {
     "Monument Valley 3": "纪念碑谷3",
     "Alien: Isolation": "异形：隔离",
     "The Survivalists": "岛屿生存者",
+    "Another Crab's Treasure": "蟹蟹寻宝奇遇",
 }
 
 # 手动维护的福利（AI、软件、Steam 等没有统一接口的）放在 manual.json，

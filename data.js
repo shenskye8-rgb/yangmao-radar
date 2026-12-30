@@ -1,13 +1,13 @@
 // 本文件由 scripts/update_epic.py 自动生成，不要手动改。
 const DEALS = [
   {
-    "title": "《岛屿生存者》免费入库",
+    "title": "《蟹蟹寻宝奇遇》免费入库",
     "category": "游戏",
     "source": "Epic",
-    "description": "Epic 限时免费，领取后永久保留。英文名 The Survivalists。",
-    "deadline": "2026-12-30T16:00:00+00:00",
-    "url": "https://store.epicgames.com/p/the-survivalists-a43bfc",
-    "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png"
+    "description": "Epic 限时免费，领取后永久保留。英文名 Another Crab's Treasure。",
+    "deadline": "2026-12-31T16:00:00+00:00",
+    "url": "https://store.epicgames.com/p/another-crabs-treasure-643c46",
+    "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg"
   },
   {
     "title": "千问办公 1 个月会员",
