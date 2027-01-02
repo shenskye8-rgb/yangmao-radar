@@ -1,21 +1,13 @@
 // 本文件由 scripts/update_epic.py 自动生成，不要手动改。
 const DEALS = [
   {
-    "title": "《蟹蟹寻宝奇遇》免费入库",
+    "title": "《收获日3》免费入库",
     "category": "游戏",
     "source": "Epic",
-    "description": "Epic 限时免费，领取后永久保留。英文名 Another Crab's Treasure。",
-    "deadline": "2026-12-31T16:00:00+00:00",
-    "url": "https://store.epicgames.com/p/another-crabs-treasure-643c46",
-    "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg"
-  },
-  {
-    "title": "千问办公 1 个月会员",
-    "category": "AI",
-    "source": "千问办公",
-    "description": "桌面端登录并完成一个新用户任务后领取，只安装不算。",
-    "deadline": "2026-12-31T23:59:59+08:00",
-    "url": "https://qwenwork.cn"
+    "description": "Epic 限时免费，领取后永久保留。英文名 PAYDAY 3。",
+    "deadline": "2027-01-07T16:00:00+00:00",
+    "url": "https://store.epicgames.com/p/payday-3",
+    "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg"
   },
   {
     "title": "《节日快车》免费入库",
@@ -24,14 +16,6 @@ const DEALS = [
     "description": "原价 6.99 美元，领取后永久保留。",
     "deadline": "2027-01-05T02:00:00+08:00",
     "url": "https://store.steampowered.com/app/222621/The_Holiday_Express/"
-  },
-  {
-    "title": "JetBrains Junie Lite 免费编程档",
-    "category": "AI",
-    "source": "JetBrains",
-    "description": "JetBrains 账号登录 Junie（IDE 内 Air 或 CLI）自动开通基础模型档，不绑卡、不扣 AI 积分；官网 FAQ 标注活动至 12 月 31 日。",
-    "deadline": "2026-12-31T23:59:59+08:00",
-    "url": "https://www.jetbrains.com/junie"
   },
   {
     "title": "PixAI 免费积分兑换码（社区汇总，未经官方核实）",
@@ -50,14 +34,6 @@ const DEALS = [
     "url": "https://www.ithome.com/1/046/823.htm"
   },
   {
-    "title": "超算互联网 SCNet 新用户免费 1000 万 Token",
-    "category": "AI",
-    "source": "国家超算互联网",
-    "description": "新用户手机号注册+实名后领 GLM-5.3-Flash 1000万Token，到账30天有效，不绑卡。注意：赠送额度用完会自动扣现金余额，账户别充值留余额，用前再领。",
-    "deadline": "2026-12-31T23:59:59+08:00",
-    "url": "https://www.scnet.cn/home/subject/maas/index.html"
-  },
-  {
     "title": "WonderFox 圣诞送 5 款软件 1 年授权",
     "category": "软件",
     "source": "WonderFox",
@@ -66,11 +42,43 @@ const DEALS = [
     "url": "https://www.videoconverterfactory.com/christmas/?26pc"
   },
   {
-    "title": "Sybil 全部模型对话+API 免费至 1 月 1 日",
+    "title": "WorkBuddy DeepSeek-V4.1-Flash + GLM-5.3-Flash 限免",
     "category": "AI",
-    "source": "Sybil",
-    "description": "注册建 API Key 即可，全部模型网页对话与 API 0 元、不扣额度。警告：官方写明免费期间未付费请求可能被存储，只跑公开内容，别喂小说稿/私有代码/隐私。2027-01-01起收费。",
-    "deadline": "2027-01-01T00:00:00+08:00",
-    "url": "https://docs.sybil.com/guides/billing"
+    "source": "腾讯 WorkBuddy",
+    "description": "打开 WorkBuddy 在模型选择里切到 DeepSeek-V4.1-Flash 或 GLM-5.3-Flash（标限时免费），每日赠送免费额度、数额未公布，用完留意积分提示；个人版全量开放，国内直连，不绑卡。",
+    "deadline": "2027-01-14T23:59:59+08:00",
+    "url": "https://www.ithome.com/1/050/193.htm"
+  },
+  {
+    "title": "ZCode 跨年 1 亿 GLM-5.4 Token",
+    "category": "AI",
+    "source": "智谱 ZCode",
+    "description": "最新版 ZCode 客户端登录后弹窗领取，每账号每设备限领一次、限量；领完在设置→模型设置切 Start Plan 并选 GLM-5.4 才扣这笔。仅客户端内用、非通用 API，未见绑卡要求，1月4日09:00清零不结转。",
+    "deadline": "2027-01-04T09:00:00+08:00",
+    "url": "https://zcode.z.ai"
+  },
+  {
+    "title": "七牛云 Conatus 每日 1 亿 Token 延期",
+    "category": "AI",
+    "source": "七牛云",
+    "description": "实名后每日 1 亿 Token，不绑卡不充值（别为升 10 亿档充值）；额度用完报错、不扣余额。活动延期至1月31日23:59。",
+    "deadline": "2027-01-31T23:59:59+08:00",
+    "url": "https://qiniu.com/ai/free-models/conatus-2026"
+  },
+  {
+    "title": "SCNet 1月每日登录领 1000 万 Token",
+    "category": "AI",
+    "source": "超算互联网 SCNet",
+    "description": "新老用户下载登录最新版客户端，首页活动入口每日领 1000 万 Token，每账号每天1次、单笔3天有效。赠额用完可能自动扣现金余额，先开「仅使用免费额度」或余额留0。",
+    "deadline": "2027-01-31T23:59:59+08:00",
+    "url": "https://www.scnet.cn/home/subject/maas/index.html"
+  },
+  {
+    "title": "115 新年祝福 18TB 长期空间",
+    "category": "软件",
+    "source": "115网盘",
+    "description": "网页端活动页领取，需短信验证；无 VIP 上传下载流量受限，别买页面推的付费 VIP。1月3日23:59截止，优先领。",
+    "deadline": "2027-01-03T23:59:59+08:00",
+    "url": "https://115.com/storage/endorse"
   }
 ];
